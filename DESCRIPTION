@@ -11,7 +11,7 @@ Description: Package for intersecting spatiotemporal attribute data. The primary
 URL: https://github.com/doi-usgs/intersectr
 BugReports: https://github.com/doi-usgs/intersectr/issues
 Imports: sf, stars, dplyr, RNetCDF, rnz, ncmeta, areal, data.table, ncdfgeom
-Remotes: dblodgett-usgs/ncmeta, doi-usgs/rnz
+Remotes: dblodgett-usgs/ncmeta@v0.4.0.9002, doi-usgs/rnz@v0.3.0
 Suggests: testthat, tibble, knitr, rmarkdown, lwgeom
 License: CC0
 Encoding: UTF-8

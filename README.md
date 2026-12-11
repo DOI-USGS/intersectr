@@ -12,7 +12,7 @@
 
 ```
 install.packages("devtools")
-devtools::install_github("USGS-R/intersectr")
+devtools::install_github("DOI-USGS/intersectr")
 ```
 
 ### Contributing:
